@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+uploads/avatars/*
+uploads/resources/*
+!uploads/avatars/.gitkeep
+!uploads/resources/.gitkeep
+*.log
+.DS_Store
+Thumbs.db
